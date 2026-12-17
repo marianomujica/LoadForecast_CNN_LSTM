@@ -1,0 +1,44 @@
+# Ignorar archivos por defecto
+*
+!*/
+
+# Código fuente
+!*.py
+!*.ipynb
+
+# Configuración
+!*.yaml
+!*.yml
+!*.json
+!*.toml
+!*.ini
+!requirements*.txt
+!config/**/*.txt
+
+# Documentación
+!*.md
+!*.rst
+!LICENSE
+!.gitignore
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Resultados de experimentos
+results/
+outputs/
+logs/
+
+# Credenciales
+.env
+.env.*
+secrets/
+credentials.json
+secrets.json
